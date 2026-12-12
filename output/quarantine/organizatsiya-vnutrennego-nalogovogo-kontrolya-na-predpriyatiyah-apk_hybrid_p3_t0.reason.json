@@ -1,0 +1,14 @@
+{
+ "doc_id": "organizatsiya-vnutrennego-nalogovogo-kontrolya-na-predpriyatiyah-apk_hybrid",
+ "page": 3,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.9036,
+ "reasons": [
+  {
+   "code": "NO_DATA_ROWS",
+   "detail": "не найдено строк с порядковым номером"
+  }
+ ]
+}

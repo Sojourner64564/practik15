@@ -1,0 +1,14 @@
+{
+ "doc_id": "NPK_Kreshshenskie_chteniya_19_01_2027_hybrid",
+ "page": 5,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.7861,
+ "reasons": [
+  {
+   "code": "NO_DATA_ROWS",
+   "detail": "не найдено строк с порядковым номером"
+  }
+ ]
+}

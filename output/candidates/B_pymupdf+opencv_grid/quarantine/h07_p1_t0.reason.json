@@ -1,0 +1,14 @@
+{
+ "doc_id": "h07",
+ "page": 1,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.9162,
+ "reasons": [
+  {
+   "code": "SUM_MISMATCH",
+   "detail": "сумма строк=7226408.57, итог в документе=13558394.73"
+  }
+ ]
+}

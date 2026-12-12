@@ -1,0 +1,14 @@
+{
+ "doc_id": "stoimostnaya-otsenka-bogatstva-nakoplennogo-v-domashnih-hozyaystvah-naseleniya-irkutskoy-oblasti_scan",
+ "page": 3,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.9283,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [-15, 15] (минус = пропуски)"
+  }
+ ]
+}

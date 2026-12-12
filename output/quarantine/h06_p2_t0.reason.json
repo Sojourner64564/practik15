@@ -1,0 +1,14 @@
+{
+ "doc_id": "h06",
+ "page": 2,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.9129,
+ "reasons": [
+  {
+   "code": "NON_NUMERIC_VALUE",
+   "detail": "строка 7: amount='27:1:232,51'"
+  }
+ ]
+}

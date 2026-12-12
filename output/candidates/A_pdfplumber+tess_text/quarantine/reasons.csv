@@ -1,0 +1,174 @@
+doc_id,page,table_idx,route,reason,detail
+d05,1,0,parser,SUM_MISMATCH,"сумма строк=7051375.25, итог в документе=7051775.75"
+d09,1,0,parser,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [4] (минус = пропуски)"
+d12,1,0,parser,NON_NUMERIC_VALUE,строка 5: amount='по договору'
+s01,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+s03,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+s04,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+s04,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+s08,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+s09,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+s10,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+s12,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+h01,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+h02,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+h03,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+h04,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+h05,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+h08,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+h10,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+h11,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+(Razdelonay tablica) metodologiya-finansovoy-restrukturizatsii-predpriyatiy-investitsionno-stroitelnogo-kompleksa,7,0,parser,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [3] (минус = пропуски)"
+(Razdelonay tablica) metodologiya-finansovoy-restrukturizatsii-predpriyatiy-investitsionno-stroitelnogo-kompleksa,8,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+(Razdelonay tablica) metodologiya-finansovoy-restrukturizatsii-predpriyatiy-investitsionno-stroitelnogo-kompleksa,9,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+(Razdelonay tablica) metodologiya-finansovoy-restrukturizatsii-predpriyatiy-investitsionno-stroitelnogo-kompleksa,9,1,parser,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [3] (минус = пропуски)"
+(Razdelonay tablica) metodologiya-finansovoy-restrukturizatsii-predpriyatiy-investitsionno-stroitelnogo-kompleksa,10,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+(Razdelonay tablica) metodologiya-finansovoy-restrukturizatsii-predpriyatiy-investitsionno-stroitelnogo-kompleksa,11,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,1,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-9] (минус = пропуски)"
+89324_7ce,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,4,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [9] (минус = пропуски)"
+89324_7ce,5,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,7,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,8,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,9,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,10,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,11,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,12,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,13,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,14,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,15,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,16,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+89324_7ce,18,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-10] (минус = пропуски)"
+933_112639,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+933_112639,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+933_112639,3,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [12] (минус = пропуски)"
+933_112639,4,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-12, 12] (минус = пропуски)"
+933_112639,5,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-11, 11] (минус = пропуски)"
+933_112639,6,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [12] (минус = пропуски)"
+933_112639,7,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [11] (минус = пропуски)"
+933_112639,8,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+agrarnyy-protektsionizm-obschestvennogo-sektora-proizvodstva-v-yamalo-nenetskom-avtonomnom-okruge,2,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii,1,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii,2,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii,4,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii,5,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii,5,1,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii,6,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii,6,1,parser,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [6] (минус = пропуски)"
+analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii,7,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii,8,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii,9,0,parser,NO_TOTAL_ROW,строка «Итого» не найдена
+analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii,10,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+dvuhfaktornaya-model-dlya-resheniya-nekotoryh-zadach-upravleniya-malym-biznesom-v-regionah,3,0,parser,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [4] (минус = пропуски)"
+ekonometricheskoe-modelirovanie-obemov-mezhregionalnoy-torgovli-novosibirskoy-oblasti,2,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+ekonometricheskoe-modelirovanie-obemov-mezhregionalnoy-torgovli-novosibirskoy-oblasti,3,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+ekonometricheskoe-modelirovanie-obemov-mezhregionalnoy-torgovli-novosibirskoy-oblasti,5,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+ekonometricheskoe-modelirovanie-obemov-mezhregionalnoy-torgovli-novosibirskoy-oblasti,6,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+faktory-i-instrumenty-aktivizatsii-investitsionnoy-deyatelnosti-v-regione,2,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+faktory-i-instrumenty-aktivizatsii-investitsionnoy-deyatelnosti-v-regione,3,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+fluktuatsii-realnogo-obmennogo-kursa-i-biznes-tsikly-v-ekonomike-rossiyskoy-federatsii-v-techenie-1994-2005-godov,10,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+fluktuatsii-realnogo-obmennogo-kursa-i-biznes-tsikly-v-ekonomike-rossiyskoy-federatsii-v-techenie-1994-2005-godov,11,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-4, 4] (минус = пропуски)"
+fluktuatsii-realnogo-obmennogo-kursa-i-biznes-tsikly-v-ekonomike-rossiyskoy-federatsii-v-techenie-1994-2005-godov,12,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-6, 6] (минус = пропуски)"
+fluktuatsii-realnogo-obmennogo-kursa-i-biznes-tsikly-v-ekonomike-rossiyskoy-federatsii-v-techenie-1994-2005-godov,13,0,ocr,NO_TOTAL_ROW,строка «Итого» не найдена
+fluktuatsii-realnogo-obmennogo-kursa-i-biznes-tsikly-v-ekonomike-rossiyskoy-federatsii-v-techenie-1994-2005-godov,14,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [8] (минус = пропуски)"
+fluktuatsii-realnogo-obmennogo-kursa-i-biznes-tsikly-v-ekonomike-rossiyskoy-federatsii-v-techenie-1994-2005-godov,16,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+fluktuatsii-realnogo-obmennogo-kursa-i-biznes-tsikly-v-ekonomike-rossiyskoy-federatsii-v-techenie-1994-2005-godov,17,0,ocr,NO_TOTAL_ROW,строка «Итого» не найдена
+fluktuatsii-realnogo-obmennogo-kursa-i-biznes-tsikly-v-ekonomike-rossiyskoy-federatsii-v-techenie-1994-2005-godov,17,0,ocr,NON_NUMERIC_VALUE,строка 2: qty='2 Е'; строка 2: amount='Series2'
+fluktuatsii-realnogo-obmennogo-kursa-i-biznes-tsikly-v-ekonomike-rossiyskoy-federatsii-v-techenie-1994-2005-godov,18,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-4] (минус = пропуски)"
+formirovanie-informatsii-o-zatratah-s-tselyu-upravleniya-prodvizheniem-tovarov,4,0,parser,NO_DATA_ROWS,не найдено строк с порядковым номером
+integrirovannye-bibliotechnye-sistemy-v-zhizni-sovremennoy-biblioteki_hybrid,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+integrirovannye-bibliotechnye-sistemy-v-zhizni-sovremennoy-biblioteki_hybrid,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+integrirovannye-bibliotechnye-sistemy-v-zhizni-sovremennoy-biblioteki_hybrid,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+integrirovannye-bibliotechnye-sistemy-v-zhizni-sovremennoy-biblioteki_hybrid,4,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+integrirovannye-bibliotechnye-sistemy-v-zhizni-sovremennoy-biblioteki_hybrid,5,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+metodika-opisaniya-buhgalterskogo-ucheta-formalizovannyy-podhod_hybrid,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+metodika-opisaniya-buhgalterskogo-ucheta-formalizovannyy-podhod_hybrid,2,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-9] (минус = пропуски)"
+metodika-opisaniya-buhgalterskogo-ucheta-formalizovannyy-podhod_hybrid,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+metodika-opisaniya-buhgalterskogo-ucheta-formalizovannyy-podhod_hybrid,4,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+metodika-opisaniya-buhgalterskogo-ucheta-formalizovannyy-podhod_hybrid,5,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-11] (минус = пропуски)"
+metodika-opisaniya-buhgalterskogo-ucheta-formalizovannyy-podhod_hybrid,6,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+metodika-opisaniya-buhgalterskogo-ucheta-formalizovannyy-podhod_hybrid,7,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+metodika-opisaniya-buhgalterskogo-ucheta-formalizovannyy-podhod_hybrid,8,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+nekotorye-podhody-k-diagnostike-stadii-zhiznennogo-tsikla-predpriyatiya_hybrid,7,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+NPK_Kreshshenskie_chteniya_19_01_2027_hybrid,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+NPK_Kreshshenskie_chteniya_19_01_2027_hybrid,3,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [4] (минус = пропуски)"
+NPK_Kreshshenskie_chteniya_19_01_2027_hybrid,7,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+organizatsiya-vnutrennego-nalogovogo-kontrolya-na-predpriyatiyah-apk_hybrid,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+organizatsiya-vnutrennego-nalogovogo-kontrolya-na-predpriyatiyah-apk_hybrid,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+organizatsiya-vnutrennego-nalogovogo-kontrolya-na-predpriyatiyah-apk_hybrid,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-etapy-razrabotki-metodiki-vybora-strategii-razvitiya-proizvodstvennoy-organizatsii-na-osnove-dvuhstupenchatoy-kriterialnoy-otsenki_hybrid,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-etapy-razrabotki-metodiki-vybora-strategii-razvitiya-proizvodstvennoy-organizatsii-na-osnove-dvuhstupenchatoy-kriterialnoy-otsenki_hybrid,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-etapy-razrabotki-metodiki-vybora-strategii-razvitiya-proizvodstvennoy-organizatsii-na-osnove-dvuhstupenchatoy-kriterialnoy-otsenki_hybrid,4,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-etapy-razrabotki-metodiki-vybora-strategii-razvitiya-proizvodstvennoy-organizatsii-na-osnove-dvuhstupenchatoy-kriterialnoy-otsenki_hybrid,5,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-etapy-razrabotki-metodiki-vybora-strategii-razvitiya-proizvodstvennoy-organizatsii-na-osnove-dvuhstupenchatoy-kriterialnoy-otsenki_hybrid,6,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-etapy-razrabotki-metodiki-vybora-strategii-razvitiya-proizvodstvennoy-organizatsii-na-osnove-dvuhstupenchatoy-kriterialnoy-otsenki_hybrid,7,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,2,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [9] (минус = пропуски)"
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,3,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-16, 16] (минус = пропуски)"
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,4,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [2] (минус = пропуски)"
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,5,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,6,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-5] (минус = пропуски)"
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,7,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,9,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-4, 4] (минус = пропуски)"
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,11,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,12,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-10, 10] (минус = пропуски)"
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,13,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,14,0,ocr,NO_TOTAL_ROW,строка «Итого» не найдена
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,15,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid,16,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-3] (минус = пропуски)"
+osobennosti-prognozirovaniya-sprosa-na-rynke-produktsii-promyshlennogo-naznacheniya_hybrid,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osobennosti-prognozirovaniya-sprosa-na-rynke-produktsii-promyshlennogo-naznacheniya_hybrid,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osobennosti-prognozirovaniya-sprosa-na-rynke-produktsii-promyshlennogo-naznacheniya_hybrid,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osobennosti-prognozirovaniya-sprosa-na-rynke-produktsii-promyshlennogo-naznacheniya_hybrid,4,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-6] (минус = пропуски)"
+osobennosti-prognozirovaniya-sprosa-na-rynke-produktsii-promyshlennogo-naznacheniya_hybrid,5,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osobennosti-upravleniya-kadrami-trudovym-potentsialom-predpriyatiya_hybrid,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osobennosti-upravleniya-kadrami-trudovym-potentsialom-predpriyatiya_hybrid,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osobennosti-upravleniya-kadrami-trudovym-potentsialom-predpriyatiya_hybrid,3,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [2] (минус = пропуски)"
+osobennosti-upravleniya-kadrami-trudovym-potentsialom-predpriyatiya_hybrid,4,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osobennosti-upravleniya-kadrami-trudovym-potentsialom-predpriyatiya_hybrid,5,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+osobennosti-upravleniya-kadrami-trudovym-potentsialom-predpriyatiya_hybrid,6,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+podderzhka-selskogo-hozyaystva-sistemnost-i-effektivnost_hybrid,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+podderzhka-selskogo-hozyaystva-sistemnost-i-effektivnost_hybrid,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+podderzhka-selskogo-hozyaystva-sistemnost-i-effektivnost_hybrid,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+podderzhka-selskogo-hozyaystva-sistemnost-i-effektivnost_hybrid,4,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+podhody-k-rassmotreniyu-obschestvennogo-sektora_scan,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+podhody-k-rassmotreniyu-obschestvennogo-sektora_scan,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+podhody-k-rassmotreniyu-obschestvennogo-sektora_scan,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+podhody-k-rassmotreniyu-obschestvennogo-sektora_scan,4,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+pokazateli-effektivnosti-upravleniya-sotsialno-ekonomicheskim-razvitiem-territorii-tyumenskoy-oblasti_scan,4,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [7] (минус = пропуски)"
+pokazateli-effektivnosti-upravleniya-sotsialno-ekonomicheskim-razvitiem-territorii-tyumenskoy-oblasti_scan,5,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-9, 9] (минус = пропуски)"
+pokazateli-effektivnosti-upravleniya-sotsialno-ekonomicheskim-razvitiem-territorii-tyumenskoy-oblasti_scan,6,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+pokazateli-effektivnosti-upravleniya-sotsialno-ekonomicheskim-razvitiem-territorii-tyumenskoy-oblasti_scan,10,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-7] (минус = пропуски)"
+pokazateli-effektivnosti-upravleniya-sotsialno-ekonomicheskim-razvitiem-territorii-tyumenskoy-oblasti_scan,14,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+problemy-ischisleniya-sebestoimosti-produktsii-v-ptitsevodstve_scan,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+problemy-ischisleniya-sebestoimosti-produktsii-v-ptitsevodstve_scan,2,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-10] (минус = пропуски)"
+problemy-ischisleniya-sebestoimosti-produktsii-v-ptitsevodstve_scan,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+problemy-kommertsializatsii-innovatsiy-na-puti-postroeniya-innovatsionnoy-ekonomiki-rossii_scan,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+problemy-kommertsializatsii-innovatsiy-na-puti-postroeniya-innovatsionnoy-ekonomiki-rossii_scan,4,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-7] (минус = пропуски)"
+problemy-kommertsializatsii-innovatsiy-na-puti-postroeniya-innovatsionnoy-ekonomiki-rossii_scan,5,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+problemy-kommertsializatsii-innovatsiy-na-puti-postroeniya-innovatsionnoy-ekonomiki-rossii_scan,6,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+proektirovanie-sistem-menedzhmenta-kachestva_scan,3,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-6, 6] (минус = пропуски)"
+proektirovanie-sistem-menedzhmenta-kachestva_scan,4,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+prostranstvennye-ogranicheniya-politiki-tsenovoy-stabilnosti-v-rossiyskoy-federatsii_scan,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+prostranstvennye-ogranicheniya-politiki-tsenovoy-stabilnosti-v-rossiyskoy-federatsii_scan,4,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+prostranstvennye-ogranicheniya-politiki-tsenovoy-stabilnosti-v-rossiyskoy-federatsii_scan,5,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [3] (минус = пропуски)"
+prostranstvennye-ogranicheniya-politiki-tsenovoy-stabilnosti-v-rossiyskoy-federatsii_scan,6,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-7] (минус = пропуски)"
+prostranstvennye-ogranicheniya-politiki-tsenovoy-stabilnosti-v-rossiyskoy-federatsii_scan,7,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+prostranstvennye-ogranicheniya-politiki-tsenovoy-stabilnosti-v-rossiyskoy-federatsii_scan,8,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+prostranstvennye-ogranicheniya-politiki-tsenovoy-stabilnosti-v-rossiyskoy-federatsii_scan,9,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+sovremennye-faktory-vliyaniya-na-razrabotku-metodiki-dolgosrochnogo-prognozirovaniya-sotsialno-ekonomicheskogo-razvitiya_scan,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+sovremennye-faktory-vliyaniya-na-razrabotku-metodiki-dolgosrochnogo-prognozirovaniya-sotsialno-ekonomicheskogo-razvitiya_scan,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+sovremennye-faktory-vliyaniya-na-razrabotku-metodiki-dolgosrochnogo-prognozirovaniya-sotsialno-ekonomicheskogo-razvitiya_scan,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+sovremennye-faktory-vliyaniya-na-razrabotku-metodiki-dolgosrochnogo-prognozirovaniya-sotsialno-ekonomicheskogo-razvitiya_scan,4,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+sovremennye-faktory-vliyaniya-na-razrabotku-metodiki-dolgosrochnogo-prognozirovaniya-sotsialno-ekonomicheskogo-razvitiya_scan,5,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+stoimostnaya-otsenka-bogatstva-nakoplennogo-v-domashnih-hozyaystvah-naseleniya-irkutskoy-oblasti_scan,1,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+stoimostnaya-otsenka-bogatstva-nakoplennogo-v-domashnih-hozyaystvah-naseleniya-irkutskoy-oblasti_scan,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+stoimostnaya-otsenka-bogatstva-nakoplennogo-v-domashnih-hozyaystvah-naseleniya-irkutskoy-oblasti_scan,3,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-15, 15] (минус = пропуски)"
+stoimostnaya-otsenka-bogatstva-nakoplennogo-v-domashnih-hozyaystvah-naseleniya-irkutskoy-oblasti_scan,4,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-13] (минус = пропуски)"
+strategicheskie-interesy-subektov-regionalnoy-ekonomiki-regionov-severa-analiz-i-soglasovanie-protivorechiy_scan,2,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+strategicheskie-interesy-subektov-regionalnoy-ekonomiki-regionov-severa-analiz-i-soglasovanie-protivorechiy_scan,3,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+strategicheskie-interesy-subektov-regionalnoy-ekonomiki-regionov-severa-analiz-i-soglasovanie-protivorechiy_scan,7,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+upravlenie-aktivami-passivami-i-missiya-banka_scan,4,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+upravlenie-aktivami-passivami-i-missiya-banka_scan,7,0,ocr,SCHEMA_COLS_MISMATCH,"ожидалось 5 колонок, в строках данных: [-7] (минус = пропуски)"
+upravlenie-aktivami-passivami-i-missiya-banka_scan,8,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером
+upravlenie-aktivami-passivami-i-missiya-banka_scan,12,0,ocr,NO_DATA_ROWS,не найдено строк с порядковым номером

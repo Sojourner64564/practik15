@@ -1,0 +1,14 @@
+{
+ "doc_id": "s03",
+ "page": 1,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.902,
+ "reasons": [
+  {
+   "code": "SUM_MISMATCH",
+   "detail": "сумма строк=40021682.33, итог в документе=20319868.22"
+  }
+ ]
+}

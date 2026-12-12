@@ -1,0 +1,14 @@
+{
+ "doc_id": "h08",
+ "page": 1,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.9045,
+ "reasons": [
+  {
+   "code": "NON_NUMERIC_VALUE",
+   "detail": "строка 3: amount='52573;95'; строка 4: qty='ы'"
+  }
+ ]
+}

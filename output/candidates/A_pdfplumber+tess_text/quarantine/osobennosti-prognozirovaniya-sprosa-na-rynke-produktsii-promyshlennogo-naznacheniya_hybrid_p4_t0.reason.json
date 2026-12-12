@@ -1,0 +1,14 @@
+{
+ "doc_id": "osobennosti-prognozirovaniya-sprosa-na-rynke-produktsii-promyshlennogo-naznacheniya_hybrid",
+ "page": 4,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.8861,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [-6] (минус = пропуски)"
+  }
+ ]
+}

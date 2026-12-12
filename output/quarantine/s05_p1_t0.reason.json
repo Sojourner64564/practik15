@@ -1,0 +1,14 @@
+{
+ "doc_id": "s05",
+ "page": 1,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.9322,
+ "reasons": [
+  {
+   "code": "NON_NUMERIC_VALUE",
+   "detail": "строка 1: qty='Zh'"
+  }
+ ]
+}

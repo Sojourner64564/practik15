@@ -1,0 +1,14 @@
+{
+ "doc_id": "prostranstvennye-ogranicheniya-politiki-tsenovoy-stabilnosti-v-rossiyskoy-federatsii_scan",
+ "page": 9,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.9255,
+ "reasons": [
+  {
+   "code": "NO_DATA_ROWS",
+   "detail": "не найдено строк с порядковым номером"
+  }
+ ]
+}

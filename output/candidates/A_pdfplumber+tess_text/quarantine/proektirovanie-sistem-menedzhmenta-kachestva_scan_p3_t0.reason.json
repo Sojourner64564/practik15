@@ -1,0 +1,14 @@
+{
+ "doc_id": "proektirovanie-sistem-menedzhmenta-kachestva_scan",
+ "page": 3,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.4561,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [-6, 6] (минус = пропуски)"
+  }
+ ]
+}

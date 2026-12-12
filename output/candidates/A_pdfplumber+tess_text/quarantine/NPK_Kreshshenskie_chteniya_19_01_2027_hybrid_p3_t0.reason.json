@@ -1,0 +1,14 @@
+{
+ "doc_id": "NPK_Kreshshenskie_chteniya_19_01_2027_hybrid",
+ "page": 3,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.9577,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [4] (минус = пропуски)"
+  }
+ ]
+}

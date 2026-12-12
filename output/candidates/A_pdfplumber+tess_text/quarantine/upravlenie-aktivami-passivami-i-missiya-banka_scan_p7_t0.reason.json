@@ -1,0 +1,14 @@
+{
+ "doc_id": "upravlenie-aktivami-passivami-i-missiya-banka_scan",
+ "page": 7,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.6595,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [-7] (минус = пропуски)"
+  }
+ ]
+}

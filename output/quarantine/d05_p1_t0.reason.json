@@ -1,0 +1,14 @@
+{
+ "doc_id": "d05",
+ "page": 1,
+ "table_idx": 0,
+ "route": "parser",
+ "extractor": "pymupdf",
+ "confidence": 1.0,
+ "reasons": [
+  {
+   "code": "SUM_MISMATCH",
+   "detail": "сумма строк=7051375.25, итог в документе=7051775.75"
+  }
+ ]
+}

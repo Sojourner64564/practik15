@@ -1,0 +1,184 @@
+{
+ "winner": "B_pymupdf+opencv_grid",
+ "router": {
+  "total": 300,
+  "by_route": {
+   "ocr": 221,
+   "parser": 79
+  },
+  "by_reason": {
+   "no_text_layer": 130,
+   "image_dominated_page": 91,
+   "text_layer_ok": 79
+  },
+  "accuracy_vs_truth": 1.0
+ },
+ "candidates": {
+  "A_pdfplumber+tess_text": {
+   "golden": {
+    "CER": 0.659635065735438,
+    "TEDS": 0.3458562525378067,
+    "TEDS_S": 0.44954899681391547,
+    "n": 10,
+    "by_route": {
+     "ocr": {
+      "CER": 0.9423358081934828,
+      "TEDS": 0.06550893219686674,
+      "TEDS_S": 0.21364142401987918,
+      "n": 7
+     },
+     "parser": {
+      "CER": 0.0,
+      "TEDS": 1.0,
+      "TEDS_S": 1.0,
+      "n": 3
+     }
+    },
+    "merged": {
+     "TEDS": 0.2748476874805774,
+     "TEDS_S": 0.32291666666666663,
+     "n": 4
+    }
+   },
+   "pages": {
+    "total": 300,
+    "by_route": {
+     "ocr": 221,
+     "parser": 79
+    },
+    "by_route_status": [
+     {
+      "route": "ocr",
+      "status": "no_table",
+      "n": 77
+     },
+     {
+      "route": "ocr",
+      "status": "ok",
+      "n": 144
+     },
+     {
+      "route": "parser",
+      "status": "no_table",
+      "n": 32
+     },
+     {
+      "route": "parser",
+      "status": "ok",
+      "n": 47
+     }
+    ]
+   },
+   "tables": {
+    "extracted": 194,
+    "accepted": 22,
+    "quarantined": 172,
+    "rows_in_parquet": 176
+   },
+   "quarantine_reasons": {
+    "NO_DATA_ROWS": 126,
+    "SCHEMA_COLS_MISMATCH": 40,
+    "NO_TOTAL_ROW": 4,
+    "NON_NUMERIC_VALUE": 2,
+    "SUM_MISMATCH": 1
+   },
+   "contract_vs_truth": {
+    "truth_clean_pages": 49,
+    "clean_accepted_correct": 22,
+    "truth_defective_pages": 4,
+    "defective_quarantined": 4,
+    "clean_quarantined_or_missed": 27
+   },
+   "seconds": 367.6,
+   "mean_conf": 1.0
+  },
+  "B_pymupdf+opencv_grid": {
+   "golden": {
+    "CER": 0.00904024772848185,
+    "TEDS": 0.9779376740147537,
+    "TEDS_S": 1.0,
+    "n": 10,
+    "by_route": {
+     "ocr": {
+      "CER": 0.01291463961211693,
+      "TEDS": 0.9684823914496479,
+      "TEDS_S": 1.0,
+      "n": 7
+     },
+     "parser": {
+      "CER": 0.0,
+      "TEDS": 1.0,
+      "TEDS_S": 1.0,
+      "n": 3
+     }
+    },
+    "merged": {
+     "TEDS": 0.9748263888888888,
+     "TEDS_S": 1.0,
+     "n": 4
+    }
+   },
+   "pages": {
+    "total": 300,
+    "by_route": {
+     "ocr": 221,
+     "parser": 79
+    },
+    "by_route_status": [
+     {
+      "route": "ocr",
+      "status": "no_table",
+      "n": 117
+     },
+     {
+      "route": "ocr",
+      "status": "ok",
+      "n": 104
+     },
+     {
+      "route": "parser",
+      "status": "no_table",
+      "n": 32
+     },
+     {
+      "route": "parser",
+      "status": "ok",
+      "n": 47
+     }
+    ]
+   },
+   "tables": {
+    "extracted": 153,
+    "accepted": 36,
+    "quarantined": 117,
+    "rows_in_parquet": 293
+   },
+   "quarantine_reasons": {
+    "NO_DATA_ROWS": 89,
+    "SCHEMA_COLS_MISMATCH": 13,
+    "SUM_MISMATCH": 8,
+    "NON_NUMERIC_VALUE": 6,
+    "NO_TOTAL_ROW": 1
+   },
+   "contract_vs_truth": {
+    "truth_clean_pages": 49,
+    "clean_accepted_correct": 32,
+    "truth_defective_pages": 4,
+    "defective_quarantined": 4,
+    "clean_quarantined_or_missed": 13,
+    "clean_accepted_SILENT_ERROR": 4
+   },
+   "seconds": 357.5,
+   "mean_conf": 0.9773699658703071
+  }
+ },
+ "corpus": {
+  "docs": 36,
+  "pages": 56,
+  "by_type": {
+   "digital": 12,
+   "scan": 12,
+   "hybrid": 12
+  }
+ }
+}

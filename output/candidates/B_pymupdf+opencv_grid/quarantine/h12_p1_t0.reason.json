@@ -1,0 +1,14 @@
+{
+ "doc_id": "h12",
+ "page": 1,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.9264,
+ "reasons": [
+  {
+   "code": "NON_NUMERIC_VALUE",
+   "detail": "строка 2: qty='Ba'"
+  }
+ ]
+}

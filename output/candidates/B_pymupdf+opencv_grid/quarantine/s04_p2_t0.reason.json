@@ -1,0 +1,14 @@
+{
+ "doc_id": "s04",
+ "page": 2,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.9294,
+ "reasons": [
+  {
+   "code": "NON_NUMERIC_VALUE",
+   "detail": "строка 8: price='{537,73'"
+  }
+ ]
+}

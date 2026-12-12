@@ -1,0 +1,14 @@
+{
+ "doc_id": "integrirovannye-bibliotechnye-sistemy-v-zhizni-sovremennoy-biblioteki_hybrid",
+ "page": 4,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.5356,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [14] (минус = пропуски)"
+  }
+ ]
+}

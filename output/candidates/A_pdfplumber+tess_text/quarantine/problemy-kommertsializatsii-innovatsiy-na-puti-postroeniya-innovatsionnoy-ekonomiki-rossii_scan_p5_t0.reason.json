@@ -1,0 +1,14 @@
+{
+ "doc_id": "problemy-kommertsializatsii-innovatsiy-na-puti-postroeniya-innovatsionnoy-ekonomiki-rossii_scan",
+ "page": 5,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.9037,
+ "reasons": [
+  {
+   "code": "NO_DATA_ROWS",
+   "detail": "не найдено строк с порядковым номером"
+  }
+ ]
+}

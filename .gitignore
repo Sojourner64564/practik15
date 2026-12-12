@@ -1,3 +1,5 @@
-output/
 __pycache__/
 *.pyc
+/output/candidates/A_pdfplumber+tess_text/quarantine/
+/output/candidates/B_pymupdf+opencv_grid/quarantine/
+/output/quarantine/

@@ -1,0 +1,14 @@
+{
+ "doc_id": "d09",
+ "page": 1,
+ "table_idx": 0,
+ "route": "parser",
+ "extractor": "pymupdf",
+ "confidence": 1.0,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [4] (минус = пропуски)"
+  }
+ ]
+}

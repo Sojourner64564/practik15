@@ -1,0 +1,14 @@
+{
+ "doc_id": "(Razdelonay tablica) metodologiya-finansovoy-restrukturizatsii-predpriyatiy-investitsionno-stroitelnogo-kompleksa",
+ "page": 9,
+ "table_idx": 1,
+ "route": "parser",
+ "extractor": "pdfplumber",
+ "confidence": 1.0,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [3] (минус = пропуски)"
+  }
+ ]
+}

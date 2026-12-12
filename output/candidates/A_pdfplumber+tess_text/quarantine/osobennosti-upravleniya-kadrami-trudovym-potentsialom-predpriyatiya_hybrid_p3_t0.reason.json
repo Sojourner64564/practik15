@@ -1,0 +1,14 @@
+{
+ "doc_id": "osobennosti-upravleniya-kadrami-trudovym-potentsialom-predpriyatiya_hybrid",
+ "page": 3,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.865,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [2] (минус = пропуски)"
+  }
+ ]
+}

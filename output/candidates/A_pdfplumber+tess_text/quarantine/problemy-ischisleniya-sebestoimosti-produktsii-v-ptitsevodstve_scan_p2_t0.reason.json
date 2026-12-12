@@ -1,0 +1,14 @@
+{
+ "doc_id": "problemy-ischisleniya-sebestoimosti-produktsii-v-ptitsevodstve_scan",
+ "page": 2,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.946,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [-10] (минус = пропуски)"
+  }
+ ]
+}

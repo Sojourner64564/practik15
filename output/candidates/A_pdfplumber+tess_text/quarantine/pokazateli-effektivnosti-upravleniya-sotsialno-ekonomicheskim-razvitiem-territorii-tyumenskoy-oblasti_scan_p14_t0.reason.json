@@ -1,0 +1,14 @@
+{
+ "doc_id": "pokazateli-effektivnosti-upravleniya-sotsialno-ekonomicheskim-razvitiem-territorii-tyumenskoy-oblasti_scan",
+ "page": 14,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.8969,
+ "reasons": [
+  {
+   "code": "NO_DATA_ROWS",
+   "detail": "не найдено строк с порядковым номером"
+  }
+ ]
+}

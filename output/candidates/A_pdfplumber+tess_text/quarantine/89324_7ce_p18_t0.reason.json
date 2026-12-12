@@ -1,0 +1,14 @@
+{
+ "doc_id": "89324_7ce",
+ "page": 18,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.9266,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [-10] (минус = пропуски)"
+  }
+ ]
+}

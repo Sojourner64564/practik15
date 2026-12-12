@@ -1,0 +1,14 @@
+{
+ "doc_id": "fluktuatsii-realnogo-obmennogo-kursa-i-biznes-tsikly-v-ekonomike-rossiyskoy-federatsii-v-techenie-1994-2005-godov",
+ "page": 13,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.7071,
+ "reasons": [
+  {
+   "code": "NO_DATA_ROWS",
+   "detail": "не найдено строк с порядковым номером"
+  }
+ ]
+}

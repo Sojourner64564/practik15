@@ -1,0 +1,14 @@
+{
+ "doc_id": "podhody-k-rassmotreniyu-obschestvennogo-sektora_scan",
+ "page": 2,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.912,
+ "reasons": [
+  {
+   "code": "NO_DATA_ROWS",
+   "detail": "не найдено строк с порядковым номером"
+  }
+ ]
+}

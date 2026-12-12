@@ -1,0 +1,14 @@
+{
+ "doc_id": "933_112639",
+ "page": 3,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_grid",
+ "confidence": 0.9455,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [15] (минус = пропуски)"
+  }
+ ]
+}

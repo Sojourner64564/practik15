@@ -1,0 +1,14 @@
+{
+ "doc_id": "osnovnye-prioritety-gosudarstvennoy-ekonomicheskoy-politiki-pri-sozdanii-novoy-ekonomiki_hybrid",
+ "page": 3,
+ "table_idx": 0,
+ "route": "ocr",
+ "extractor": "tess_text",
+ "confidence": 0.8321,
+ "reasons": [
+  {
+   "code": "SCHEMA_COLS_MISMATCH",
+   "detail": "ожидалось 5 колонок, в строках данных: [-16, 16] (минус = пропуски)"
+  }
+ ]
+}

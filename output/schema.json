@@ -1,0 +1,16 @@
+{
+ "doc_id": "string",
+ "source_file": "string",
+ "page": "int32",
+ "table_idx": "int32",
+ "row_idx": "int32",
+ "item_no": "int32",
+ "name": "string",
+ "qty": "double",
+ "price": "double",
+ "amount": "double",
+ "table_total": "double",
+ "route": "string",
+ "extractor": "string",
+ "confidence": "double"
+}

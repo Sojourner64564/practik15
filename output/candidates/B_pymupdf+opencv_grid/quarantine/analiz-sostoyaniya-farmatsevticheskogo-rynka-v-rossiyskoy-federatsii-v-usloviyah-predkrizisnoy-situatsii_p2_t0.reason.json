@@ -1,0 +1,14 @@
+{
+ "doc_id": "analiz-sostoyaniya-farmatsevticheskogo-rynka-v-rossiyskoy-federatsii-v-usloviyah-predkrizisnoy-situatsii",
+ "page": 2,
+ "table_idx": 0,
+ "route": "parser",
+ "extractor": "pymupdf",
+ "confidence": 1.0,
+ "reasons": [
+  {
+   "code": "NO_DATA_ROWS",
+   "detail": "не найдено строк с порядковым номером"
+  }
+ ]
+}
