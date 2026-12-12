@@ -1,0 +1,11 @@
+services:
+  pipeline:
+    build: .
+    command: python -m pipeline.run_all
+    volumes:
+      - ./output:/app/output        # результаты
+      - ./data:/app/data            # корпус, golden; сюда же можно положить data/corpus_real/*.pdf
+  tests:
+    build: .
+    profiles: ["test"]
+    command: python -m pytest -q tests
